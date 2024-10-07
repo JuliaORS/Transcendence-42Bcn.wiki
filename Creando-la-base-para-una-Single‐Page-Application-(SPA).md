@@ -64,3 +64,21 @@ Igual que antes, se nos crea una app basica de Django, con sus archivos y su est
 Lo primero que haremos (porque sino se nos va a olvidar) es añadir la app `users` en el apartado de INSTALLED_APPS del archivo `backend/pong_game/pong_game/settings.py`.A medida que vayamos haciendo, añadiremos todas las apps que usemos, propias y externas.
 
 Para hacerlo, entre los _brackets_ (mejor si es al final), escribiremos `'users',`. Con coma al final aunque sea la ultima app y con las comillas simples.
+
+Despues, iremos al archivo `backend/pong_game/pong_game/urls.py` y le diremos que cuando se reciba una peticion tal que `<whatever>/users`, llamaremos a la app users (mas concretamente a su archivo urls.py).
+
+Para hacerlo, escribiremos esto en el archivo `backend/pong_game/pong_game/urls.py`:
+
+```
+from django.contrib import admin
+from django.urls import path, include
+
+urlpatterns = [
+    path('admin/', admin.site.urls),
+    path('users/', include('users.urls')),
+]
+```
+
+Especial atencion al `import` de `include`! No funcionara si no esta.
+
+Ahora solo queda hacer la gestion de los usuarios en la app users y ya estaria, _easy peasy_, animos!!
