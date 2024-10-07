@@ -53,6 +53,8 @@ Genial pregunta! Seguramente las palabras tecnicas no sean estas, pero vamos a h
 En nuestro proyecto queremos/debemos gestionar el login, hacer un juego, poner unas estadisticas, etc. 
 Para cada uno de estos modulos, crearemos una app, que sera llamada al recibir cierta peticion y hara la gestion que convenga. Por ejemplo, si nuestra url fuera `ping-pong.com`, al hacer `ping-pong.com/login` se recibiria una peticion para hacer un login y el _package_ del proyecto llamaria a la app que gestiona el login (nada extremadamente nuevo).
 
+### A crear Apps!
+
 Asi pues, vamos a crear nuestra primera app, que se llamara `users` y en un futuro se encargara de manejar cosas relacionadas con los usuarios como, por ejemplo, el login.
 
 ```
