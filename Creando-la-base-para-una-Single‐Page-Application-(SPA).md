@@ -3,6 +3,14 @@ Funciona cargando el contenido HTML, CSS y JavaScript por completo al abrir la w
 ### Que es una SPA?
 Una _Single-Page Application_ o SPA es una aplicacion web que carga el contenido por completo al abrir la web y, al navegar por ella, solamente carga el contenido nuevo, sin recargar la pagina entera. [Aqui se explica mas y mejor](https://digital55.com/blog/que-son-single-page-application-spa-desarrollo-elegido-por-gmail-linkedin/).
 
+### Antes de empezar
+
+Puede que necesites instalarte el módulo de Django:
+
+```
+python3 -m pip install django
+```
+
 ### Como empezamos?
 
 Primero, vamos a crear la base del backend. 
